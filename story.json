@@ -1,0 +1,277 @@
+{
+  "version": 1,
+  "generator": {
+    "minDepth": 5,
+    "maxDepth": 5,
+    "branchingByStep": [
+      3,
+      3,
+      2,
+      4,
+      3
+    ],
+    "earlyDeathSteps": [
+      1,
+      2,
+      3
+    ],
+    "noHintText": true,
+    "places": [
+      "Berlin",
+      "Münster",
+      "München",
+      "Essen",
+      "Turin",
+      "Mailand",
+      "Rom",
+      "Enschede",
+      "Amsterdam",
+      "Ruhrgebiet"
+    ]
+  },
+  "groups": {
+    "bloch": {
+      "label": "Künstler",
+      "seed": 4319,
+      "introNote": "Du schreibst im Versteck. Nachrichten sickern herein: Frontberichte, Gerüchte, Flüstern. Die Verse müssen schnell reagieren – und sie können Konsequenzen haben.",
+      "timelineFacts": [
+        "Sommer 1943 bröckelt die Achse: In Italien geraten Regime und Armee ins Wanken.",
+        "Nachrichten von Verhaftungen und Razzien kursieren, doch das Radio ist streng kontrolliert.",
+        "Weit entfernt, aber spürbar: In Turin legen Arbeiter Fabriken lahm; Unruhe greift um sich."
+      ],
+      "italyAnchor": {
+        "title": "Italien erwacht",
+        "promptBits": [
+          "Ein Reim über Italiens Erwachen – doch wer erwacht, wird auch gesehen.",
+          "Ein Vers jagt den nächsten. Du formulierst, streichst, änderst – und triffst einen Nerv.",
+          "Die Pointe sitzt. Aber ein Spitzel liest mit."
+        ]
+      },
+      "contextFragments": [
+        "Nach deiner letzten Entscheidung {LAST}, erreichst du flüsternd verbreitete Zeilen. Die Strophe über Italien kursiert in {PLACE}.",
+        "Die Stimmung ist gespannt. Seit den Umbrüchen in Italien fragt man leise, wer als Nächstes stürzt.",
+        "Dein Blatt ist klein, doch es wandert. Einige lachen, andere notieren mit ruhigem Blick."
+      ],
+      "choices": [
+        {
+          "t": "Ein neues Blatt mit aktuellen Versen heimlich vervielfältigen.",
+          "tag": "copy"
+        },
+        {
+          "t": "Die Zeile über Italien umschreiben und schärfer zuspitzen.",
+          "tag": "sharpen"
+        },
+        {
+          "t": "Die Hefte nur im engsten Kreis vorlesen.",
+          "tag": "circle"
+        },
+        {
+          "t": "Einen Boten zu Bekannten schicken, die weiter verteilen.",
+          "tag": "courier"
+        }
+      ],
+      "deathEvents": [
+        {
+          "whenMaxStep": 3,
+          "msg": "Späte Schritte im Treppenhaus. Jemand hat ein Reimblatt weitergegeben. Du wirst abgeführt, verhört und verschwindest in Haft. Von dir bleibt ein Akteneintrag und ein paar Blätter, die andere heimlich bewahren."
+        },
+        {
+          "whenMaxStep": 2,
+          "msg": "Ein Nachbar meldet ungewöhnlichen Besuch. Die Mappe mit den Heften wird gefunden. Nach Tagen der Befragung endet dein Weg im Verborgenen; zurück bleibt Schweigen."
+        }
+      ],
+      "endings": [
+        {
+          "k": "spread",
+          "msg": "Deine Blätter wandern, handwarm, von Küche zu Werkbank. Die Zeilen über Italien werden zum flüsternden Kommentar der Woche. Du bleibst nicht berühmt, nur wirksam."
+        },
+        {
+          "k": "silence",
+          "msg": "Du stellst die Hefte ein. Später heißt es, man habe sie gelesen — irgendwo, irgendwann. Deine Verse wurden Erinnerung, bevor sie Geschichte wurden."
+        },
+        {
+          "k": "arrest",
+          "msg": "Die Mappe ist weg. Die Stiege knarrt, Türen schließen sich. Die Fragen enden erst, als deine Spur es tut."
+        }
+      ]
+    },
+    "christ": {
+      "label": "Christen",
+      "seed": 8421,
+      "introNote": "Zwischen Predigt, Hilfe und Papier ist kein sicherer Ort. Worte können retten, aber auch verraten.",
+      "timelineFacts": [
+        "Predigten gegen staatliche Tötungen verbreiten sich auf Umwegen.",
+        "Verhaftungen von Geistlichen und Laien nehmen zu.",
+        "Flugblätter an Universitäten führen zu Prozessen ohne Gnade."
+      ],
+      "contextFragments": [
+        "Nach {LAST} flüstern Gemeindemitglieder über eine verwegene Predigt. Jemand bittet um Hilfe für Gefährdete.",
+        "Die Kanzel ist kein Schutzraum. Protokolle wandern schneller als Menschen.",
+        "Die Luft ist schwer von Gesang — und von Angst, dass jeder Ton mitnotiert wird."
+      ],
+      "choices": [
+        {
+          "t": "Eine Passage verfassen, die staatliche Tötungen klar verurteilt.",
+          "tag": "sermon"
+        },
+        {
+          "t": "Ein Flugblatt vervielfältigen und übergeben.",
+          "tag": "leaflet"
+        },
+        {
+          "t": "Eine Schutzunterkunft vermitteln, ohne Namen zu nennen.",
+          "tag": "harbor"
+        },
+        {
+          "t": "Schweigen und nur seelsorgen — ohne Papier.",
+          "tag": "silence"
+        }
+      ],
+      "deathEvents": [
+        {
+          "whenMaxStep": 3,
+          "msg": "Zwei Männer warten nach der Andacht. Der Weg führt nicht heim. In einem Raum ohne Fenster werden Fragen gestellt, bis keine Antworten mehr erwartet werden."
+        },
+        {
+          "whenMaxStep": 2,
+          "msg": "Ein Blatt bleibt an einer Tür hängen. Ein Griff, ein Protokoll, ein Abtransport. Danach ist nur noch der Aktendeckel übrig."
+        }
+      ],
+      "endings": [
+        {
+          "k": "aid",
+          "msg": "Die Unterkunft blieb unentdeckt. Eine Familie kommt durch den Winter. Niemand schreibt darüber — und gerade deshalb geschah es."
+        },
+        {
+          "k": "trial",
+          "msg": "Ein Verfahren ohne Verteidigung. Der Richter kennt die Antwort vor der Frage. Das Urteil fällt am gleichen Tag."
+        },
+        {
+          "k": "whisper",
+          "msg": "Die Predigt spricht in Andeutungen. Sie wandert als Kopie — nicht sauber, aber lesbar — und trifft auf erschöpfte Augen."
+        }
+      ]
+    },
+    "worker": {
+      "label": "Arbeiter",
+      "seed": 2987,
+      "introNote": "Werkhallen, Sirenen, Kontrolle. Worte sind selten, Zeichen reichen. Manche Schraube sitzt absichtlich schief.",
+      "timelineFacts": [
+        "Im Norden Italiens stehen Bänder still; in manchen Werken rollen Panzer vor die Tore.",
+        "Zwangsarbeiter leben unter ständiger Überwachung; schon Verdacht führt in Lager.",
+        "Bombennächte unterbrechen Schichten; Lücken im System öffnen und schließen sich."
+      ],
+      "contextFragments": [
+        "Nach {LAST} ist die Halle lauter als sonst. Flüstern begleitet den Lärm der Maschine.",
+        "Ein Vorarbeiter zählt, ein anderer notiert. Der Plan hängt aus, die Angst auch.",
+        "Die Glocke der Pause klingt wie eine Warnung. Irgendwo klemmt die Linie — mit Absicht?"
+      ],
+      "choices": [
+        {
+          "t": "Ein Ersatzteil minimal falsch justieren — unauffällig.",
+          "tag": "sabotage-micro"
+        },
+        {
+          "t": "Schichttausch verabreden, um eine Kontrolle zu umgehen.",
+          "tag": "shift"
+        },
+        {
+          "t": "Nur schweigen und beobachten; Zeichen sammeln.",
+          "tag": "observe"
+        },
+        {
+          "t": "Ein kurzer Stillstand als 'Störung' melden.",
+          "tag": "stall"
+        }
+      ],
+      "deathEvents": [
+        {
+          "whenMaxStep": 3,
+          "msg": "Eine Kontrolleinheit greift zu. Hände auf dem Tisch, Namen werden abgefragt. Später kehrst du nicht zurück; die Halle läuft weiter."
+        },
+        {
+          "whenMaxStep": 2,
+          "msg": "Ein Spitzel war näher als gedacht. Der Weg führt durch ein Tor mit Stacheldraht. Danach verliert sich deine Spur."
+        }
+      ],
+      "endings": [
+        {
+          "k": "slow",
+          "msg": "Viele kleine Abweichungen summieren sich. Ein Transport bleibt liegen; Zahlen stimmen nicht mehr. Niemand weiß genau warum."
+        },
+        {
+          "k": "strike",
+          "msg": "Für Stunden steht das Band. Danach wurde lange nicht mehr laut gesprochen, doch das Echo blieb."
+        },
+        {
+          "k": "caught",
+          "msg": "Ein Protokoll, unterschrieben ohne zu lesen. Die Halle läuft weiter. Du nicht."
+        }
+      ]
+    }
+  },
+  "contextTemplates": {
+    "base": [
+      "{FACT} {ANCHOR} {FRAG}",
+      "{ANCHOR} {FACT} {FRAG}",
+      "{FRAG} {FACT}"
+    ],
+    "anchorBits": {
+      "bloch": [
+        "Dein Blatt kreist um »Italien erwacht«. Die Wörter stehen, als würde jemand neben dir atmen.",
+        "Die Pointe über Italien sitzt; sie klingt wie Nachrichten in Reimform.",
+        "Zwischen Tintengeruch und Unruhe wächst das Gedicht über Italiens Erwachen."
+      ],
+      "christ": [
+        "Aus Predigtmitschriften werden Kopien; wer sie liest, nimmt Risiko auf sich.",
+        "Jemand erwähnt ein Urteil gegen Flugblätter; der Tonfall bleibt ruhig, die Hände nicht.",
+        "Eine Andacht endet, eine Observation beginnt."
+      ],
+      "worker": [
+        "Aus Italien sickern Meldungen von stillen Werken; in deiner Halle klingen sie nach.",
+        "Kontrollen häufen sich; wer stolpert, stolpert tief.",
+        "Sirenen übertönen den Flurfunk; danach hört man genauer hin."
+      ]
+    },
+    "lastChoiceRef": [
+      "Zuletzt hast du »{LASTTXT}« getan.",
+      "Vorher war dein Schritt: »{LASTTXT}«.",
+      "Der letzte Entschluss: »{LASTTXT}«."
+    ]
+  },
+  "fatalChoiceMap": {
+    "bloch": {
+      "1": [
+        1
+      ],
+      "2": [
+        2
+      ],
+      "3": [
+        3
+      ]
+    },
+    "christ": {
+      "1": [
+        2
+      ],
+      "2": [
+        1
+      ],
+      "3": [
+        3
+      ]
+    },
+    "worker": {
+      "1": [
+        4
+      ],
+      "2": [
+        1
+      ],
+      "3": [
+        2
+      ]
+    }
+  }
+}
